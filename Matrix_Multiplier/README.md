@@ -4,6 +4,26 @@
 
 Target Cyclone IV E EP4CE22F17C8. Open `quartus/matrix_multiplier.qpf` in Quartus Prime Lite. The top is `rtl/matrix_multiplier.sv`. No external libraries or instantiated vendor IP are required.
 
+## Architecture
+
+![Controller, input memories, skew buffers, MAC array and output row selection](docs/images/architecture.svg)
+
+The [controller](rtl/matrix_controller.sv) reads column `k` of A and row `k` of B together. The [skew buffers](rtl/input_skew_buffer.sv) delay lane `i` by `i` enabled cycles. Once all N pairs have been read, the buffers shift in zeros while the remaining operands travel through the array.
+
+### How the operands meet
+
+![A moves right and B moves down through nine MACs. First operand pairs arrive on edges 1 through 5.](docs/images/array.svg)
+
+Each cell in the [array](rtl/mac_array.sv) accumulates one output element. For example, `C[2,2]` receives `A[2,0]` and `B[0,2]` on edge 5. Each operand has spent two cycles in its skew buffer and two more crossing the array. The next two pairs arrive on edges 6 and 7.
+
+### Inside one MAC
+
+![Registered operands feed a signed multiplier, a product register and an adder with accumulator feedback](docs/images/mac.svg)
+
+The [top level](rtl/matrix_multiplier.sv) enables the product register in every [MAC](rtl/mac.sv). For operands of width `W = DATA_WIDTH`, the multiplier produces a signed `2W`-bit product. The adder sign-extends that product to the accumulator width.
+
+In the 3×3 example, the last pair enters the bottom-right MAC on edge 7. The product registers on edge 8 and the final sum becomes readable on edge 9. The [output memory](rtl/output_ram.sv) forwards the selected row during `done` and saves the full matrix on the following edge.
+
 ## Interface
 
 - Set `ARRAY_SIZE` to 3, 5 or 7 at elaboration. Inputs are signed two's complement, 16 bits by default. Keep the default accumulator width of `2*DATA_WIDTH + $clog2(ARRAY_SIZE)` for full precision.

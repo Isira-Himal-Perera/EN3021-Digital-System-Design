@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="468" viewBox="0 0 1000 468" role="img" aria-labelledby="title desc">
+<title id="title">Registered MAC datapath</title>
+<desc id="desc">Registered signed inputs feed both neighboring cells and a multiplier. A product register separates the multiply and add. The accumulator feeds back to the adder.</desc>
+<defs>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0960AF"/></marker>
+<marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#007562"/></marker>
+<marker id="c" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6544AC"/></marker>
+<marker id="d" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#263D56"/></marker>
+<marker id="s" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#51657B"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="44" text-anchor="middle" font-size="19" font-weight="700" fill="#6544AC">03</text>
+<text x="76" y="44" text-anchor="start" font-size="26" font-weight="700" fill="#263D56">Pipelined multiply–accumulate</text>
+<text x="971" y="44" text-anchor="end" font-size="17" font-weight="500" fill="#51657B">PIPELINE_PRODUCT = 1</text>
+<path d="M28 65H972" stroke="#CDD8E4"/>
+<text x="178" y="104" text-anchor="middle" font-size="18" font-weight="700" fill="#51657B">Capture operands</text>
+<text x="494" y="104" text-anchor="middle" font-size="18" font-weight="700" fill="#51657B">Register product</text>
+<text x="845" y="104" text-anchor="middle" font-size="18" font-weight="700" fill="#51657B">Accumulate</text>
+<text x="48" y="203" text-anchor="middle" font-size="19" font-weight="600" fill="#0960AF">a_in</text>
+<path d="M77 197H107" fill="none" stroke="#0960AF" stroke-width="2.6" marker-end="url(#a)"/>
+<rect x="110" y="163" width="136" height="68" rx="10" fill="#EAF4FF" stroke="#0960AF" stroke-width="1.6"/>
+<text x="178" y="193" text-anchor="middle" font-size="20" font-weight="700" fill="#0960AF">a_out</text>
+<text x="178" y="217" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">W bits</text>
+<path d="M246 197H302V218L340 249" fill="none" stroke="#0960AF" stroke-width="2.6" marker-end="url(#a)"/>
+<circle cx="274" cy="197" r="4" fill="#0960AF"/>
+<path d="M274 197v-49h52" fill="none" stroke="#0960AF" stroke-width="2.6" marker-end="url(#a)"/>
+<text x="336" y="154" text-anchor="start" font-size="17" font-weight="600" fill="#0960AF">To the right</text>
+<text x="48" y="343" text-anchor="middle" font-size="19" font-weight="600" fill="#007562">b_in</text>
+<path d="M77 337H107" fill="none" stroke="#007562" stroke-width="2.6" marker-end="url(#b)"/>
+<rect x="110" y="303" width="136" height="68" rx="10" fill="#E1F7F0" stroke="#007562" stroke-width="1.6"/>
+<text x="178" y="333" text-anchor="middle" font-size="20" font-weight="700" fill="#007562">b_out</text>
+<text x="178" y="357" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">W bits</text>
+<path d="M246 337H302V316L340 285" fill="none" stroke="#007562" stroke-width="2.6" marker-end="url(#b)"/>
+<circle cx="274" cy="337" r="4" fill="#007562"/>
+<path d="M274 337v49h52" fill="none" stroke="#007562" stroke-width="2.6" marker-end="url(#b)"/>
+<text x="336" y="392" text-anchor="start" font-size="17" font-weight="600" fill="#007562">To the cell below</text>
+<text x="365" y="277" text-anchor="middle" font-size="32" font-weight="600" fill="#263D56">×</text>
+<text x="684" y="277" text-anchor="middle" font-size="32" font-weight="600" fill="#263D56">+</text>
+<path d="M395 267H427" fill="none" stroke="#263D56" stroke-width="2.6" marker-end="url(#d)"/>
+<rect x="430" y="229" width="142" height="76" rx="10" fill="#F1EDFF" stroke="#6544AC" stroke-width="1.6"/>
+<text x="501" y="263" text-anchor="middle" font-size="20" font-weight="700" fill="#6544AC">addend</text>
+<text x="501" y="287" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">2W bits</text>
+<path d="M572 267H651" fill="none" stroke="#263D56" stroke-width="2.6" marker-end="url(#d)"/>
+<text x="613" y="221" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">Sign</text>
+<text x="613" y="241" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">extend</text>
+<path d="M714 267H757" fill="none" stroke="#263D56" stroke-width="2.6" marker-end="url(#d)"/>
+<rect x="760" y="229" width="167" height="76" rx="10" fill="#F1EDFF" stroke="#6544AC" stroke-width="1.6"/>
+<text x="843.5" y="263" text-anchor="middle" font-size="20" font-weight="700" fill="#6544AC">acc_out</text>
+<text x="843.5" y="287" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">ACC_WIDTH bits</text>
+<path d="M927 267H978" fill="none" stroke="#263D56" stroke-width="2.6" marker-end="url(#d)"/>
+<circle cx="948" cy="267" r="4" fill="#6544AC"/>
+<path d="M948 267V370H684V300" fill="none" stroke="#6544AC" stroke-width="2.6" marker-end="url(#c)"/>
+<text x="815" y="356" text-anchor="middle" font-size="17" font-weight="600" fill="#6544AC">Previous sum</text>
+<text x="500" y="440" text-anchor="middle" font-size="18" font-weight="500" fill="#51657B">On the first enabled edge, clr_acc clears addend and acc_out while a_out and b_out load.</text>
+</g>
+</svg>

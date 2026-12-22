@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="575" viewBox="0 0 1000 575" role="img" aria-labelledby="title desc">
+<title id="title">Matrix multiplier data and control paths</title>
+<desc id="desc">Two input memories feed skew buffers and an N by N MAC array. The controller sequences reads, computation and output capture.</desc>
+<defs>
+<marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#0960AF"/></marker>
+<marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#007562"/></marker>
+<marker id="c" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#6544AC"/></marker>
+<marker id="d" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#263D56"/></marker>
+<marker id="s" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#51657B"/></marker>
+</defs>
+<rect width="100%" height="100%" fill="#FFFFFF"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="32" y="44" text-anchor="middle" font-size="19" font-weight="700" fill="#6544AC">01</text>
+<text x="76" y="44" text-anchor="start" font-size="26" font-weight="700" fill="#263D56">Matrix multiplier</text>
+<text x="971" y="44" text-anchor="end" font-size="17" font-weight="500" fill="#51657B">Solid data paths   /   Dashed controls</text>
+<path d="M28 65H972" stroke="#CDD8E4"/>
+<rect x="142" y="90" width="774" height="68" rx="10" fill="#F1EDFF" stroke="#6544AC" stroke-width="1.6"/>
+<text x="529" y="120" text-anchor="middle" font-size="20" font-weight="700" fill="#6544AC">Matrix controller</text>
+<text x="529" y="144" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">matrix_controller</text>
+<text x="59" y="130" text-anchor="middle" font-size="18" font-weight="500" fill="#263D56">start</text>
+<path d="M92 124H139" fill="none" stroke="#6544AC" stroke-width="2.6" stroke-dasharray="6 5" marker-end="url(#c)"/>
+<path d="M213 158V251" fill="none" stroke="#6544AC" stroke-width="2.6" stroke-dasharray="6 5" marker-end="url(#c)"/>
+<text x="223" y="202" text-anchor="start" font-size="16" font-weight="600" fill="#6544AC">rd_addr</text>
+<path d="M445 158V251" fill="none" stroke="#6544AC" stroke-width="2.6" stroke-dasharray="6 5" marker-end="url(#c)"/>
+<text x="455" y="202" text-anchor="start" font-size="16" font-weight="600" fill="#6544AC">skew_en · rd_en</text>
+<path d="M665 158V251" fill="none" stroke="#6544AC" stroke-width="2.6" stroke-dasharray="6 5" marker-end="url(#c)"/>
+<text x="675" y="202" text-anchor="start" font-size="16" font-weight="600" fill="#6544AC">mac_en · clr_acc</text>
+<path d="M868 158V251" fill="none" stroke="#6544AC" stroke-width="2.6" stroke-dasharray="6 5" marker-end="url(#c)"/>
+<text x="878" y="202" text-anchor="start" font-size="16" font-weight="600" fill="#6544AC">capture_en</text>
+<text x="68" y="300" text-anchor="middle" font-size="17" font-weight="600" fill="#0960AF">wr_data_a</text>
+<path d="M116 294H140" fill="none" stroke="#0960AF" stroke-width="2.6" marker-end="url(#a)"/>
+<rect x="143" y="254" width="151" height="80" rx="10" fill="#EAF4FF" stroke="#0960AF" stroke-width="1.6"/>
+<text x="218.5" y="290" text-anchor="middle" font-size="20" font-weight="700" fill="#0960AF">A memory</text>
+<text x="218.5" y="314" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">Column k</text>
+<path d="M294 294H349" fill="none" stroke="#0960AF" stroke-width="2.6" marker-end="url(#a)"/>
+<rect x="352" y="254" width="180" height="80" rx="10" fill="#EAF4FF" stroke="#0960AF" stroke-width="1.6"/>
+<text x="442" y="290" text-anchor="middle" font-size="20" font-weight="700" fill="#0960AF">A skew buffer</text>
+<text x="442" y="314" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">Lane i · i cycles</text>
+<path d="M532 294H592" fill="none" stroke="#0960AF" stroke-width="2.6" marker-end="url(#a)"/>
+<text x="68" y="436" text-anchor="middle" font-size="17" font-weight="600" fill="#007562">wr_data_b</text>
+<path d="M116 430H140" fill="none" stroke="#007562" stroke-width="2.6" marker-end="url(#b)"/>
+<rect x="143" y="390" width="151" height="80" rx="10" fill="#E1F7F0" stroke="#007562" stroke-width="1.6"/>
+<text x="218.5" y="426" text-anchor="middle" font-size="20" font-weight="700" fill="#007562">B memory</text>
+<text x="218.5" y="450" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">Row k</text>
+<path d="M294 430H349" fill="none" stroke="#007562" stroke-width="2.6" marker-end="url(#b)"/>
+<rect x="352" y="390" width="180" height="80" rx="10" fill="#E1F7F0" stroke="#007562" stroke-width="1.6"/>
+<text x="442" y="426" text-anchor="middle" font-size="20" font-weight="700" fill="#007562">B skew buffer</text>
+<text x="442" y="450" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">Lane i · i cycles</text>
+<path d="M532 430H592" fill="none" stroke="#007562" stroke-width="2.6" marker-end="url(#b)"/>
+<path d="M213 234H128V370H213V387" fill="none" stroke="#6544AC" stroke-width="2.6" stroke-dasharray="6 5" marker-end="url(#c)"/>
+<circle cx="213" cy="234" r="4" fill="#6544AC"/>
+<path d="M445 234H332V370H445V387" fill="none" stroke="#6544AC" stroke-width="2.6" stroke-dasharray="6 5" marker-end="url(#c)"/>
+<circle cx="445" cy="234" r="4" fill="#6544AC"/>
+<rect x="595" y="254" width="144" height="216" rx="10" fill="#EFF3F8" stroke="#263D56" stroke-width="1.6"/>
+<text x="667" y="335" text-anchor="middle" font-size="25" font-weight="700" fill="#263D56">N × N</text>
+<text x="667" y="368" text-anchor="middle" font-size="21" font-weight="700" fill="#263D56">MAC array</text>
+<text x="667" y="400" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">mac_array</text>
+<path d="M739 362H798" fill="none" stroke="#263D56" stroke-width="2.6" marker-end="url(#d)"/>
+<rect x="801" y="254" width="173" height="216" rx="10" fill="#EFF3F8" stroke="#263D56" stroke-width="1.6"/>
+<text x="887.5" y="358" text-anchor="middle" font-size="20" font-weight="700" fill="#263D56">Output RAM</text>
+<text x="887.5" y="382" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">Select row r</text>
+<text x="887" y="503" text-anchor="middle" font-size="16" font-weight="500" fill="#51657B">rd_matrix_id</text>
+<path d="M887 486V471" fill="none" stroke="#263D56" stroke-width="2.6" marker-end="url(#d)"/>
+<path d="M974 362H987V544H806" fill="none" stroke="#263D56" stroke-width="2.6" marker-end="url(#d)"/>
+<text x="717" y="550" text-anchor="middle" font-size="19" font-weight="700" fill="#263D56">matrix_c_out</text>
+<text x="28" y="548" text-anchor="start" font-size="17" font-weight="500" fill="#51657B">busy and done report controller status.</text>
+</g>
+</svg>

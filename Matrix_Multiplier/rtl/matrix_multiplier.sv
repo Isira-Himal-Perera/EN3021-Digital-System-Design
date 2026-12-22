@@ -1,6 +1,4 @@
-// File: matrix_multiplier.sv
-// Description: Top-level Systolic Array Matrix Multiplier integrating input RAMs, 
-//              input skew buffers, FSM controller, MAC array, and output RAM.
+`timescale 1ns/1ps
 
 module matrix_multiplier #(
     parameter int ARRAY_SIZE = 7,
@@ -11,56 +9,42 @@ module matrix_multiplier #(
     input  logic                                clk,
     input  logic                                rst_n,
 
-    // Control Interface
     input  logic                                start,
     output logic                                busy,
     output logic                                done,
 
-    // Input RAM Write Interface: Matrix A
     input  logic                                wr_en_a,
     input  logic [ADDR_WIDTH-1:0]               wr_addr_a,
     input  logic [0:ARRAY_SIZE-1][DATA_WIDTH-1:0] wr_data_a,
 
-    // Input RAM Write Interface: Matrix B
     input  logic                                wr_en_b,
     input  logic [ADDR_WIDTH-1:0]               wr_addr_b,
     input  logic [0:ARRAY_SIZE-1][DATA_WIDTH-1:0] wr_data_b,
 
-    // Output Matrix Selection & Output Interface
     input  logic [ADDR_WIDTH-1:0]               rd_matrix_id,
     output logic [0:ARRAY_SIZE-1][ACC_WIDTH-1:0]  matrix_c_out
 );
 
-    // -------------------------------------------------------------------------
-    // Internal Signals
-    // -------------------------------------------------------------------------
-    // Controller -> Input RAM
     logic [ADDR_WIDTH-1:0]                                rd_addr;
 
-    // Input RAM -> Skew buffer
     logic [0:ARRAY_SIZE-1][DATA_WIDTH-1:0]                ram_dout_a;
     logic [0:ARRAY_SIZE-1][DATA_WIDTH-1:0]                ram_dout_b;
 
-    // Skew buffer -> MAC Array
     logic [0:ARRAY_SIZE-1][DATA_WIDTH-1:0]                skew_dout_a;
     logic [0:ARRAY_SIZE-1][DATA_WIDTH-1:0]                skew_dout_b;
 
-    // MAC Array -> Output RAM
     logic [0:ARRAY_SIZE-1][0:ARRAY_SIZE-1][ACC_WIDTH-1:0] mac_matrix_out;
 
-    // Controller -> Array & Memories
     logic                                                 mac_en;
     logic                                                 clr_acc;
     logic                                                 skew_en;
     logic                                                 rd_en;
     logic                                                 capture_en;
 
-    // -------------------------------------------------------------------------
-    // 1. Input Memory Instances 
-    // -------------------------------------------------------------------------
     input_ram #(
         .ARRAY_SIZE (ARRAY_SIZE),
-        .DATA_WIDTH (DATA_WIDTH)
+        .DATA_WIDTH (DATA_WIDTH),
+        .ADDR_WIDTH (ADDR_WIDTH)
     ) u_input_ram_a (
         .clk        (clk),
         .write_en   (wr_en_a),
@@ -72,7 +56,8 @@ module matrix_multiplier #(
 
     input_ram #(
         .ARRAY_SIZE (ARRAY_SIZE),
-        .DATA_WIDTH (DATA_WIDTH)
+        .DATA_WIDTH (DATA_WIDTH),
+        .ADDR_WIDTH (ADDR_WIDTH)
     ) u_input_ram_b (
         .clk        (clk),
         .write_en   (wr_en_b),
@@ -82,9 +67,6 @@ module matrix_multiplier #(
         .dout       (ram_dout_b)
     );
 
-    // -------------------------------------------------------------------------
-    // 2. Input Skew Buffers (A: Row Skew, B: Column Skew)
-    // -------------------------------------------------------------------------
     input_skew_buffer #(
         .ARRAY_SIZE (ARRAY_SIZE),
         .DATA_WIDTH (DATA_WIDTH)
@@ -109,9 +91,6 @@ module matrix_multiplier #(
         .dout       (skew_dout_b)
     );
 
-    // -------------------------------------------------------------------------
-    // 3. Central Controller FSM
-    // -------------------------------------------------------------------------
     matrix_controller #(
         .ARRAY_SIZE (ARRAY_SIZE),
         .ADDR_WIDTH (ADDR_WIDTH)
@@ -129,13 +108,11 @@ module matrix_multiplier #(
         .rd_addr_cnt(rd_addr)
     );
 
-    // -------------------------------------------------------------------------
-    // 4. Systolic MAC Array
-    // -------------------------------------------------------------------------
     mac_array #(
         .ARRAY_SIZE (ARRAY_SIZE),
         .DATA_WIDTH (DATA_WIDTH),
-        .ACC_WIDTH  (ACC_WIDTH)
+        .ACC_WIDTH  (ACC_WIDTH),
+        .PIPELINE_PRODUCT (1'b1)
     ) u_mac_array (
         .clk        (clk),
         .rst_n      (rst_n),
@@ -146,9 +123,6 @@ module matrix_multiplier #(
         .c_matrix   (mac_matrix_out)
     );
 
-    // -------------------------------------------------------------------------
-    // 5. Output Parallel Memory
-    // -------------------------------------------------------------------------
     output_ram #(
         .ARRAY_SIZE  (ARRAY_SIZE),
         .ACC_WIDTH   (ACC_WIDTH),

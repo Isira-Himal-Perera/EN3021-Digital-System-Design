@@ -1,29 +1,22 @@
-// File: input_ram.sv
-// Description: Dual-port vector RAM for storing input Matrices A and B.
-//              Provides single-cycle row/column vector access to prevent array stalls.
+`timescale 1ns/1ps
 
 module input_ram #(
-    parameter int ARRAY_SIZE = 7,                   // Matrix dimension / Vector width
-    parameter int DATA_WIDTH = 16,                  // Bit-width per data element
-    parameter int ADDR_WIDTH = $clog2(ARRAY_SIZE)   // Calculated address width
+    parameter int ARRAY_SIZE = 7,
+    parameter int DATA_WIDTH = 16,
+    parameter int ADDR_WIDTH = $clog2(ARRAY_SIZE)
 )(
     input  logic                                clk,
 
-    // Write Interface (Single-cycle vector load)
-    input  logic                                write_en,   // Write enable flag
-    input  logic [ADDR_WIDTH-1:0]               wr_addr,    // Write row/column address
-    input  logic [0:ARRAY_SIZE-1][DATA_WIDTH-1:0] din,        // Packed vector input data
+    input  logic                                write_en,
+    input  logic [ADDR_WIDTH-1:0]               wr_addr,
+    input  logic [0:ARRAY_SIZE-1][DATA_WIDTH-1:0] din,
 
-    // Read Interface (Streams directly into skew buffers)
-    input  logic [ADDR_WIDTH-1:0]               rd_addr,    // Read row/column address
-    output logic [0:ARRAY_SIZE-1][DATA_WIDTH-1:0] dout        // Packed vector output data
+    input  logic [ADDR_WIDTH-1:0]               rd_addr,
+    output logic [0:ARRAY_SIZE-1][DATA_WIDTH-1:0] dout
 );
 
-    // Memory array: Depth array of N-element packed vectors
-    // Quartus Prime will infer Block RAM (BRAM) for this structure
     logic [0:ARRAY_SIZE-1][DATA_WIDTH-1:0] mem [0:ARRAY_SIZE-1];
 
-    // Synchronous Read/Write Logic
     always_ff @(posedge clk) begin
         if (write_en) begin
             mem[wr_addr] <= din;

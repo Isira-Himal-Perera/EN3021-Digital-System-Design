@@ -1,64 +1,51 @@
-// File: mac.sv
-// Description: Parameterized Multiply-Accumulate (MAC) Processing Element
+`timescale 1ns/1ps
 
 module mac #(
-    parameter int DATA_WIDTH = 16,                      // Width of input data A and B
-    parameter int ACC_WIDTH  = (2 * DATA_WIDTH) + 4     // Width of accumulator (prevents overflow)
+    parameter int DATA_WIDTH = 16,
+    parameter int ACC_WIDTH  = (2 * DATA_WIDTH) + 4,
+    parameter bit PIPELINE_PRODUCT = 0
 )(
     input  logic                    clk,
     input  logic                    rst_n,
 
-    // Control Signals
-    input  logic                    clr_acc,            // Clears accumulator for a new dot-product
-    input  logic                    enable,             // Clock enable for computing pipeline
+    input  logic                    clr_acc,
+    input  logic                    enable,
 
-    // Data Inputs
     input  logic [DATA_WIDTH-1:0]   a_in,
     input  logic [DATA_WIDTH-1:0]   b_in,
 
-    // Systolic Forwarding Outputs (Passes inputs to adjacent PEs)
     output logic [DATA_WIDTH-1:0]   a_out,
     output logic [DATA_WIDTH-1:0]   b_out,
 
-    // Accumulated Result Output
     output logic [ACC_WIDTH-1:0]    acc_out
 );
 
-    // Pipeline Registers
-    logic signed [DATA_WIDTH-1:0]   a_reg, b_reg;
-    logic signed [ACC_WIDTH-1:0]    acc_reg;
+    logic signed [2*DATA_WIDTH-1:0] product, addend;
+    assign product = $signed(a_out) * $signed(b_out);
 
-    // Signed multiplication product
-    logic signed [2*DATA_WIDTH-1:0] mult_product;
+    // Split the multiplier and carry chain. Flush the pending product on clear.
+    generate
+        if (PIPELINE_PRODUCT) begin : gen_product
+            always_ff @(posedge clk or negedge rst_n) begin
+                if (!rst_n)
+                    addend <= '0;
+                else if (enable)
+                    addend <= clr_acc ? '0 : product;
+            end
+        end else begin : gen_direct
+            assign addend = product;
+        end
+    endgenerate
 
-    // Continuous assignment for multiplication logic (mapped directly to DSP blocks)
-    assign mult_product = a_reg * b_reg;
-
-    // Forwarding register outputs
-    assign a_out   = a_reg;
-    assign b_out   = b_reg;
-    assign acc_out = acc_reg;
-
-    // Sequential Logic: Input buffering and Accumulation
     always_ff @(posedge clk or negedge rst_n) begin
         if (!rst_n) begin
-            a_reg   <= '0;
-            b_reg   <= '0;
-            acc_reg <= '0;
+            a_out   <= '0;
+            b_out   <= '0;
+            acc_out <= '0;
         end else if (enable) begin
-            // Register input values for systolic array forwarding
-            a_reg <= a_in;
-            b_reg <= b_in;
-
-            // Multiply-Accumulate Logic
-            if (clr_acc) begin
-                // Reset accumulator to 0
-                acc_reg <= '0;
-            end else begin
-                // Accumulate incoming product into previous total
-                acc_reg <= ACC_WIDTH'(mult_product) + acc_reg;
-            end
+            a_out   <= a_in;
+            b_out   <= b_in;
+            acc_out <= clr_acc ? '0 : $signed(acc_out) + ACC_WIDTH'(addend);
         end
     end
-
 endmodule

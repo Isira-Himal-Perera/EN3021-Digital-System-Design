@@ -1,0 +1,11 @@
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE22F17C8
+set_global_assignment -name TOP_LEVEL_ENTITY A2
+set_global_assignment -name SYSTEMVERILOG_FILE ../../rtl/A2.sv
+set_global_assignment -name SDC_FILE core.sdc
+set_global_assignment -name SEED 1
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 2
+set_parameter -name W 16
+set_instance_assignment -name VIRTUAL_PIN ON -to a[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to b[*]
+set_instance_assignment -name VIRTUAL_PIN ON -to y[*]

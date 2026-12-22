@@ -1,0 +1,9 @@
+# Keep imported benchmark files byte-identical on checkout.
+/*.py -text
+/README.md -text
+/Report.html -text
+/results.csv -text
+/tb.sv -text
+/rtl/*.sv -text
+/sim/verification.log -text
+/runs/*/* -text

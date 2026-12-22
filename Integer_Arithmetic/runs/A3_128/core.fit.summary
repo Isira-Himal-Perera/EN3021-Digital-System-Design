@@ -1,0 +1,16 @@
+Fitter Status : Failed - Mon Dec 21 10:38:21 2026
+Quartus Prime Version : 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+Revision Name : core
+Top-level Entity Name : A3
+Family : Cyclone IV E
+Device : EP4CE22F17C8
+Timing Models : Final
+Total logic elements : 44,786 / 22,320 ( 201 % )
+    Total combinational functions : 44,530 / 22,320 ( 200 % )
+    Dedicated logic registers : 514 / 22,320 ( 2 % )
+Total registers : 514
+Total pins : 5 / 154 ( 3 % )
+Total virtual pins : 512
+Total memory bits : 0 / 608,256 ( 0 % )
+Embedded Multiplier 9-bit elements : 0 / 132 ( 0 % )
+Total PLLs : 0 / 4 ( 0 % )

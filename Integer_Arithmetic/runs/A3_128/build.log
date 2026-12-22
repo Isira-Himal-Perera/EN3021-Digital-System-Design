@@ -1,0 +1,631 @@
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Info: *******************************************************************
+Info: Running Quartus Prime Analysis & Synthesis
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Mon Dec 21 10:34:32 2026
+Info: Command: quartus_map core
+Info (20032): Parallel compilation is enabled and will use up to 2 processors
+Info (12021): Found 1 design units, including 1 entities, in source file /users/user/documents/chatgpt/integer-multiplier-and-devider/rtl/a3.sv
+    Info (12023): Found entity 1: A3 File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 1
+Info (12127): Elaborating entity "A3" for the top level hierarchy
+Info (10008): Verilog HDL or VHDL information: EDA Netlist Writer cannot regroup multidimensional array "tree" into its bus
+Info (286030): Timing-Driven Synthesis is running
+Info (16010): Generating hard_block partition "hard_block:auto_generated_inst"
+    Info (16011): Adding 0 node(s), including 0 DDIO, 0 PLL, 0 transceiver and 0 LCELL
+Info (15717): Design contains 512 virtual pins; timing numbers associated with paths containing virtual pins are estimates
+    Info (15719): Pin "y[0]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[1]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[2]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[3]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[4]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[5]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[6]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[7]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[8]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[9]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[10]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[11]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[12]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[13]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[14]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[15]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[16]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[17]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[18]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[19]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[20]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[21]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[22]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[23]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[24]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[25]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[26]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[27]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[28]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[29]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[30]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[31]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[32]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[33]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[34]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[35]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[36]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[37]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[38]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[39]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[40]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[41]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[42]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[43]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[44]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[45]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[46]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[47]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[48]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[49]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[50]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[51]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[52]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[53]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[54]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[55]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[56]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[57]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[58]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[59]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[60]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[61]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[62]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[63]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[64]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[65]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[66]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[67]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[68]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[69]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[70]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[71]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[72]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[73]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[74]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[75]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[76]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[77]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[78]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[79]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[80]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[81]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[82]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[83]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[84]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[85]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[86]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[87]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[88]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[89]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[90]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[91]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[92]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[93]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[94]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[95]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[96]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[97]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[98]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[99]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[100]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[101]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[102]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[103]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[104]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[105]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[106]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[107]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[108]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[109]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[110]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[111]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[112]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[113]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[114]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[115]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[116]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[117]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[118]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[119]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[120]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[121]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[122]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[123]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[124]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[125]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[126]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[127]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[128]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[129]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[130]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[131]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[132]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[133]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[134]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[135]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[136]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[137]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[138]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[139]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[140]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[141]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[142]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[143]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[144]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[145]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[146]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[147]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[148]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[149]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[150]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[151]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[152]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[153]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[154]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[155]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[156]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[157]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[158]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[159]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[160]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[161]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[162]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[163]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[164]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[165]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[166]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[167]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[168]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[169]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[170]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[171]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[172]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[173]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[174]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[175]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[176]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[177]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[178]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[179]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[180]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[181]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[182]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[183]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[184]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[185]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[186]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[187]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[188]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[189]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[190]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[191]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[192]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[193]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[194]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[195]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[196]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[197]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[198]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[199]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[200]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[201]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[202]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[203]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[204]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[205]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[206]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[207]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[208]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[209]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[210]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[211]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[212]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[213]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[214]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[215]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[216]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[217]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[218]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[219]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[220]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[221]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[222]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[223]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[224]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[225]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[226]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[227]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[228]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[229]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[230]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[231]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[232]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[233]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[234]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[235]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[236]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[237]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[238]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[239]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[240]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[241]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[242]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[243]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[244]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[245]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[246]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[247]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[248]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[249]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[250]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[251]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[252]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[253]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[254]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15719): Pin "y[255]" is virtual output pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 45
+    Info (15718): Pin "a[0]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[0]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[1]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[1]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[2]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[2]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[3]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[3]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[4]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[4]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[5]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[5]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[6]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[6]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[7]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[7]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[8]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[8]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[9]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[9]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[10]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[10]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[11]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[11]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[12]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[12]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[13]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[13]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[14]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[14]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[15]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[15]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[16]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[16]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[17]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[17]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[18]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[18]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[19]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[19]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[20]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[20]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[21]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[21]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[22]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[22]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[23]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[23]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[24]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[24]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[25]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[25]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[26]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[26]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[27]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[27]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[28]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[28]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[29]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[29]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[30]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[30]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[31]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[31]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[32]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[32]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[33]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[33]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[34]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[34]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[35]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[35]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[36]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[36]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[37]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[37]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[38]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[38]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[39]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[39]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[40]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[40]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[41]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[41]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[42]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[42]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[43]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[43]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[44]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[44]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[45]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[45]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[46]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[46]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[47]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[47]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[48]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[48]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[49]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[49]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[50]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[50]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[51]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[51]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[52]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[52]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[53]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[53]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[54]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[54]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[55]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[55]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[56]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[56]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[57]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[57]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[58]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[58]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[59]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[59]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[60]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[60]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[61]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[61]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[62]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[62]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[63]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[63]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[64]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[64]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[65]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[65]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[66]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[66]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[67]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[67]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[68]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[68]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[69]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[69]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[70]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[70]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[71]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[71]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[72]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[72]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[73]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[73]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[74]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[74]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[75]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[75]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[76]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[76]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[77]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[77]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[78]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[78]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[79]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[79]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[80]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[80]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[81]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[81]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[82]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[82]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[83]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[83]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[84]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[84]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[85]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[85]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[86]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[86]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[87]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[87]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[88]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[88]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[89]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[89]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[90]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[90]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[91]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[91]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[92]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[92]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[93]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[93]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[94]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[94]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[95]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[95]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[96]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[96]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[97]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[97]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[98]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[98]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[99]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[99]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[100]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[100]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[101]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[101]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[102]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[102]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[103]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[103]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[104]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[104]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[105]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[105]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[106]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[106]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[107]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[107]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[108]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[108]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[109]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[109]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[110]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[110]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[111]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[111]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[112]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[112]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[113]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[113]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[114]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[114]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[115]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[115]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[116]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[116]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[117]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[117]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[118]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[118]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[119]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[119]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[120]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[120]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[121]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[121]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[122]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[122]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[123]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[123]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[124]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[124]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[125]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[125]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[126]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[126]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "a[127]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (15718): Pin "b[127]" is virtual input pin File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+Info (21057): Implemented 45046 device resources after synthesis - the final resource count might be different
+    Info (21058): Implemented 3 input pins
+    Info (21059): Implemented 2 output pins
+    Info (21061): Implemented 45041 logic cells
+Info (144001): Generated suppressed messages file C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/runs/A3_128/core.map.smsg
+Info: Quartus Prime Analysis & Synthesis was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 5027 megabytes
+    Info: Processing ended: Mon Dec 21 10:37:53 2026
+    Info: Elapsed time: 00:03:21
+    Info: Total CPU time (on all processors): 00:05:39
+TBBmalloc: skip allocation functions replacement in ucrtbase.dll: unknown prologue for function _msize
+Info: *******************************************************************
+Info: Running Quartus Prime Fitter
+    Info: Version 25.1std.0 Build 1129 10/21/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Mon Dec 21 10:37:53 2026
+Info: Command: quartus_fit core
+Info: qfit2_default_script.tcl version: #1
+Info: Project  = core
+Info: Revision = core
+Info (20032): Parallel compilation is enabled and will use up to 2 processors
+Info (119006): Selected device EP4CE22F17C8 for design "core"
+Info (21076): High junction temperature operating condition is not set. Assuming a default value of '85'.
+Info (21076): Low junction temperature operating condition is not set. Assuming a default value of '0'.
+Info (171003): Fitter is performing an Auto Fit compilation, which may decrease Fitter effort to reduce compilation time
+Warning (292013): Feature LogicLock is only available with a valid subscription license. You can purchase a software subscription to gain full access to this feature.
+Info (176444): Device migration not selected. If you intend to use device migration later, you may need to change the pin assignments as they may be incompatible with other devices
+    Info (176445): Device EP4CE10F17C8 is compatible
+    Info (176445): Device EP4CE6F17C8 is compatible
+    Info (176445): Device EP4CE15F17C8 is compatible
+Info (169124): Fitter converted 5 user pins into dedicated programming pins
+    Info (169125): Pin ~ALTERA_ASDO_DATA1~ is reserved at location C1
+    Info (169125): Pin ~ALTERA_FLASH_nCE_nCSO~ is reserved at location D2
+    Info (169125): Pin ~ALTERA_DCLK~ is reserved at location H1
+    Info (169125): Pin ~ALTERA_DATA0~ is reserved at location H2
+    Info (169125): Pin ~ALTERA_nCEO~ is reserved at location F16
+Warning (15714): Some pins have incomplete I/O assignments. Refer to the I/O Assignment Warnings report for details
+Critical Warning (169085): No exact pin location assignment(s) for 5 pins of 5 total pins. For the list of pins please refer to the I/O Assignment Warnings table in the fitter report.
+Info (332104): Reading SDC File: 'core.sdc'
+Info (332151): Clock uncertainty is not calculated until you update the timing netlist.
+Info (332154): The derive_clock_uncertainty command did not apply clock uncertainty to any clock-to-clock transfers.
+Info (332129): Detected timing requirements -- optimizing circuit to achieve only the specified requirements
+Info (332111): Found 1 clocks
+    Info (332111):   Period   Clock Name
+    Info (332111): ======== ============
+    Info (332111):   10.000          clk
+Info (176353): Automatically promoted node clk~input (placed in PIN E1 (CLK1, DIFFCLK_0n)) File: C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/rtl/A3.sv Line: 2
+    Info (176355): Automatically promoted destinations to use location or clock signal Global Clock CLKCTRL_G2
+Info (176233): Starting register packing
+Info (176235): Finished register packing
+    Extra Info (176219): No registers were packed into other blocks
+Info (176214): Statistics of I/O pins that need to be placed that use the same VCCIO and VREF, before I/O pin placement
+    Info (176211): Number of I/O pins in group: 4 (unused VREF, 2.5V VCCIO, 2 input, 2 output, 0 bidirectional)
+        Info (176212): I/O standards used: 2.5 V.
+Info (176215): I/O bank details before I/O pin placement
+    Info (176214): Statistics of I/O banks
+        Info (176213): I/O bank number 1 does not use VREF pins and has undetermined VCCIO pins. 5 total pin(s) used --  9 pins available
+        Info (176213): I/O bank number 2 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  16 pins available
+        Info (176213): I/O bank number 3 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  25 pins available
+        Info (176213): I/O bank number 4 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  20 pins available
+        Info (176213): I/O bank number 5 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  18 pins available
+        Info (176213): I/O bank number 6 does not use VREF pins and has undetermined VCCIO pins. 1 total pin(s) used --  12 pins available
+        Info (176213): I/O bank number 7 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  24 pins available
+        Info (176213): I/O bank number 8 does not use VREF pins and has undetermined VCCIO pins. 0 total pin(s) used --  24 pins available
+Info (171121): Fitter preparation operations ending: elapsed time is 00:00:10
+Info (14896): Fitter has disabled Advanced Physical Optimization because it is not supported for the current family.
+Info (170189): Fitter placement preparation operations beginning
+Error (170011): Design contains 45042 blocks of type combinational node.  However, the device contains only 22320 blocks.
+Info (170190): Fitter placement preparation operations ending: elapsed time is 00:00:01
+Info (11888): Total time spent on timing analysis during the Fitter is 0.27 seconds.
+Error (171000): Can't fit design in device
+Info (144001): Generated suppressed messages file C:/Users/User/Documents/ChatGPT/integer-multiplier-and-devider/runs/A3_128/core.fit.smsg
+Error: Quartus Prime Fitter was unsuccessful. 2 errors, 3 warnings
+    Error: Peak virtual memory: 5299 megabytes
+    Error: Processing ended: Mon Dec 21 10:38:21 2026
+    Error: Elapsed time: 00:00:28
+    Error: Total CPU time (on all processors): 00:00:28

@@ -1,4 +1,6 @@
-# Signed matrix multiplier
+# Part C — Signed matrix multiplier
+
+[Project overview](../README.md) · [Parts A and B](../Integer_Arithmetic/README.md)
 
 Target Cyclone IV E EP4CE22F17C8. Open `quartus/matrix_multiplier.qpf` in Quartus Prime Lite. The top is `rtl/matrix_multiplier.sv`. No external libraries or instantiated vendor IP are required.
 

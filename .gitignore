@@ -18,3 +18,16 @@
 *.bak
 *.flock
 *.chg
+
+# Local Questa / ModelSim libraries, settings and waveforms
+work/
+rtl_work/
+modelsim.ini
+transcript
+*.wlf
+*.vcd
+vsim_stacktrace.vstf
+
+# Local viva presentation and video build files
+/.viva_build/
+/EN3021_Viva.pptx

@@ -1,0 +1,7 @@
+*
+!.gitignore
+!custom.qpf
+!custom.qsf
+!custom.sdc
+!custom_tb.sv
+!README.md

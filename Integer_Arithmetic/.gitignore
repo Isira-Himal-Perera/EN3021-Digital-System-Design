@@ -8,6 +8,11 @@ runs/*/greybox_tmp/
 runs/*/*.qws
 
 # Keep the published reports that the results and packaging scripts read.
-!/runs/*/core.*.rpt
-!/runs/*/core.*.summary
+!/runs/*/core.map.rpt
+!/runs/*/core.map.summary
+!/runs/*/core.fit.rpt
+!/runs/*/core.fit.summary
+!/runs/*/core.sta.rpt
+!/runs/*/core.sta.summary
+!/runs/*/core.flow.rpt
 /Arithmetic.zip

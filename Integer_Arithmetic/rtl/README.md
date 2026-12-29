@@ -13,4 +13,4 @@ Each file defines its own top-level module. Set `W` to 8, 16, 32, 64 or 128 at e
 
 Multipliers return the full product in `y`. Dividers pack the remainder in the upper half of `y` and the quotient in the lower half. Division by zero completes on acceptance with remainder `a` and quotient −1.
 
-[Project instructions](../README.md) · [Shared testbench](../tb.sv) · [Results](../results.csv)
+[Project instructions](../README.md) · [Shared testbench](../tb/tb.sv) · [Results](../results.csv)

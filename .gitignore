@@ -12,6 +12,10 @@
 *.summary
 *.smsg
 *.jdi
+*.jditmp
+*.sof
+*.pof
+*.sld
 *.pin
 *.done
 *.qdf
@@ -31,3 +35,6 @@ vsim_stacktrace.vstf
 # Local viva presentation and video build files
 /.viva_build/
 /EN3021_Viva.pptx
+
+# Local submission copies, exports and archives
+/Submission/

@@ -3,7 +3,7 @@
 /README.md -text
 /Report.html -text
 /results.csv -text
-/tb.sv -text
+/tb/tb.sv -text
 /rtl/*.sv -text
 /sim/verification.log -text
 /runs/*/* -text

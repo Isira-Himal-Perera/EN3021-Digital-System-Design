@@ -1,0 +1,22 @@
+{
+  "folders": [{ "name": "EN3021", "path": "." }],
+  "settings": {
+    "files.exclude": {
+      ".viva_build": true,
+      "**/db": true,
+      "**/incremental_db": true,
+      "**/greybox_tmp": true,
+      "**/work": true,
+      "**/rtl_work": true,
+      "**/__pycache__": true,
+      "**/modelsim.ini": true,
+      "**/*.wlf": true,
+      "**/*.qws": true,
+      "**/*.smsg": true,
+      "**/*.done": true,
+      "**/*.jdi*": true,
+      "**/*.sld": true,
+      "**/*.pin": true
+    }
+  }
+}
